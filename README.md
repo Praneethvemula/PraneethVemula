@@ -1,6 +1,11 @@
 # 💫 About Me:
 Hi, I'm Praneeth Vemula, a B.Tech 3rd-year student at Anurag Engineering College with a strong interest in Full Stack Web Development and UI/UX Design. I am currently in the learning stage, exploring modern web technologies and improving my skills through hands-on projects. I enjoy building projects with the help of AI tools, which allows me to learn faster, experiment with new ideas, and understand real-world development workflows. My focus is on gaining practical experience in frontend and backend development, problem-solving, and creating user-friendly applications. I am always eager to learn new technologies, work on innovative projects, and grow as a software developer.
 
+## 🌐 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/Praneeth Vemula
+- Instagram: https://www.instagram.com/Praneeth_1618
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Praneeth_1618) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Praneeth vemula) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Praneeth Vemula) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vemulapraneeth108@gmail.com) 
 
