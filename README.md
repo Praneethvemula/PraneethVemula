@@ -1,5 +1,35 @@
 # 💫 About Me:
-Hi, I'm Praneeth Vemula, a B.Tech 3rd-year student at Anurag Engineering College with a strong interest in Full Stack Web Development and UI/UX Design. I am currently in the learning stage, exploring modern web technologies and improving my skills through hands-on projects. I enjoy building projects with the help of AI tools, which allows me to learn faster, experiment with new ideas, and understand real-world development workflows. My focus is on gaining practical experience in frontend and backend development, problem-solving, and creating user-friendly applications. I am always eager to learn new technologies, work on innovative projects, and grow as a software developer.
+Hi, I'm **Praneeth Vemula**, a B.Tech 3rd-year student at Anurag Engineering College with a strong interest in **Data Analytics and Full Stack Web Development**. I am passionate about exploring data, building web applications, and solving real-world problems through technology.
+
+I am currently developing my skills in data analysis, data visualization, frontend development, and backend development. I enjoy working with tools like Excel, SQL, Python, Pandas, and Power BI to analyze data and generate meaningful insights. Alongside this, I am learning HTML, CSS, JavaScript, and backend technologies to build interactive and user-friendly web applications.
+
+I enjoy creating practical projects with the help of AI tools, experimenting with new technologies, and continuously improving my technical skills. My goal is to gain hands-on experience in both Data Analytics and Full Stack Development while building innovative and impactful solutions.
+
+## 🌐 Socials:
+- Instagram
+- LinkedIn
+- Email
+
+## 📊 Data Analytics:
+- Microsoft Excel
+- SQL / MySQL
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Power BI
+
+## 💻 Full Stack Development:
+- HTML5
+- CSS3
+- JavaScript
+- C
+- C++
+- Python
+- MySQL
+- Git
+- GitHub
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Praneeth_1618) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Praneethvemula) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vemulapraneeth108@gmail.com) 
